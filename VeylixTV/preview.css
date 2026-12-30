@@ -1,0 +1,56 @@
+*{box-sizing:border-box}
+body{margin:0;background:#0c0e10;color:#eef2f5;font:16px system-ui,sans-serif;text-align:center}
+main{width:min(94vw,960px,clamp(640px,57vw,960px),max(600px,102svh));margin:auto}
+header{display:grid;place-items:center;min-height:70px}
+header .locale-trigger{position:absolute;top:16px;right:3vw}
+h1{font-size:clamp(19px,1.55vw,25px);line-height:1.3;margin:16px 0}
+img{width:40px;border-radius:24%}
+section{position:relative;aspect-ratio:16/9;overflow:hidden;border:1px solid #246078;border-radius:clamp(12px,1vw,16px);background:black;box-shadow:0 12px 70px #008ace20}
+video{width:100%;height:100%;display:block;object-fit:contain}
+video[poster]{object-fit:cover}
+button{cursor:pointer;font:inherit;color:inherit}
+#play{position:absolute;inset:0;margin:auto;width:clamp(52px,5vw,80px);height:clamp(52px,5vw,80px);border-radius:50%;border:0;background:#ed0026;box-shadow:0 0 35px #ed002688}
+#play:before,#play:after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid #ff334d;background:#ed002630;animation:pulse 2s infinite}
+#play:after{animation-delay:-1s}
+@keyframes pulse{to{transform:scale(1.85);opacity:0}}
+@media(prefers-reduced-motion:reduce){#play:before,#play:after{animation:none}}
+.sr{position:absolute;inset:36% 34% 36% 42%;background:white;clip-path:polygon(0 0,100% 50%,0 100%);font-size:0}
+[role=alert]{position:absolute;bottom:4%;left:50%;transform:translateX(-50%);background:#000c;padding:6px 12px;border-radius:8px;white-space:nowrap}
+
+a{color:#adc0d1;text-decoration:none}
+#download{background:#101723;color:white;border:1px solid #35445b;border-radius:24px;width:min(92vw,410px);padding:28px;text-align:center}
+#download::backdrop{background:#030611cc;backdrop-filter:blur(8px)}
+h2{font-size:24px;margin-bottom:8px}
+p{color:#bdccdb;margin:0 0 22px}
+#download a{display:flex;justify-content:center;align-items:center;gap:12px;background:#202c3c;padding:14px;margin:10px 0;border-radius:14px}
+#download a[href]{background:#dc1239;color:white;font-weight:bold}
+#download button{background:none;border:0;padding:10px}
+.formats,.features,.features span,nav{display:flex;align-items:center;justify-content:center}
+.formats{gap:8px;margin:10px auto 20px}
+.formats span{border:1px solid #282e35;color:#93a2b4;padding:4px 9px;border-radius:5px;font:bold 10px/1.1 system-ui;letter-spacing:1px}
+.formats span:first-child{color:#4ac9ea;background:#0e2028;border-color:#194656}
+.formats span:last-child{color:#48c77f;background:#0b1d16;border-color:#16402a}
+#watch{border:0;border-radius:12px;background:linear-gradient(125deg,#f34444,#fc1640 50%,#b30020);box-shadow:0 6px 24px #fa102b66;padding:0 30px;min-width:min(255px,90%);min-height:56px;font-size:19px;font-weight:900;text-transform:uppercase}
+#watch:before{content:"";display:inline-block;border:7px solid transparent;border-left:12px solid white;margin-inline-end:8px}
+#watch:hover{filter:brightness(1.13)}
+#watch:disabled{opacity:.48;cursor:default;box-shadow:none}
+.note{margin:9px 0 18px;color:#a59da9;font-size:12px}
+.features{width:fit-content;max-width:100%;margin:0 auto 12px;border:1px solid #2b2d31;background:#131518;border-radius:13px;padding:12px;color:#a4b3c7;font-size:13px;font-weight:600}
+.features span{padding:4px 17px;gap:8px}
+.features span+span{border-inline-start:1px solid #303236}
+.features svg{flex:none;width:17px;fill:none;stroke:#46c6ea;stroke-width:2;stroke-linejoin:round}
+footer{background:#07080a;box-shadow:0 0 0 100vmax #07080a;clip-path:inset(0 -100vmax);padding:22px 0;color:#8894a5;font-size:11px;line-height:1.8}
+nav{flex-wrap:wrap;gap:6px 19px;text-transform:uppercase;letter-spacing:.7px;font-weight:700;margin-bottom:9px}
+footer a{color:#94a0b3}
+footer a:hover{color:#54d3fa}
+@media(max-width:760px){
+ header{padding-top:46px}
+ header .locale-trigger{top:9px}
+ .features{display:grid;grid-template-columns:1fr 1fr;row-gap:10px;width:100%;padding:10px 0}
+ .features span{padding:4px 6px;font-size:12px}
+ .features span:nth-child(3){border:0}
+}
+
+section progress{position:absolute;inset:0;margin:auto;width:38%;accent-color:#ed0026;pointer-events:none}
+section{cursor:pointer}
+@media(max-width:760px){section{aspect-ratio:auto;width:min(100%,34vh);width:min(100%,34svh);margin:auto}video{aspect-ratio:9/16}}

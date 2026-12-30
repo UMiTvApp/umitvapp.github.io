@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" type="image/png" href="images/app-icon.png">
+<title>在线工具 · Veylix TV</title>
+<style>
+*{box-sizing:border-box}
+body{margin:auto;width:min(1140px,92%);background:radial-gradient(ellipse at top right,#123056,transparent 550px),#070c16;color:#edf6ff;font:16px/1.65 system-ui;min-height:100vh;padding-bottom:80px}
+a{color:#83e5ff;text-decoration:none}
+header,.row{display:flex;align-items:center;flex-wrap:wrap;gap:12px}
+header{padding:26px 0 40px;justify-content:space-between}
+header a:first-child{font:bold 23px system-ui;color:white;display:flex;align-items:center;gap:10px}
+img{border-radius:10px}
+h1{font-size:clamp(32px,5vw,54px);letter-spacing:-.04em;margin:8px 0}
+p,small,label{color:#aec2dc}
+nav{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:14px}
+nav a,article,details{border-radius:18px;padding:22px;background:#101c30;border:1px solid #233958}
+nav a:hover,details[open]{border-color:#77dcff;background:#142846}
+strong{display:block;font-size:20px;color:white;margin:10px 0 4px}
+small{display:block;font-size:14px}
+article,details{margin:14px 0}
+input,textarea,button,select,.download{background:#071122;color:white;border:1px solid #344e70;border-radius:10px;padding:11px;font:inherit;max-width:100%;min-width:0}
+textarea,label{display:block;width:100%;margin:10px 0}
+input:not([type=file]),select,.row label{flex:1 1 145px}
+button,.download,summary{cursor:pointer}
+button:hover,.download:hover{border-color:#83e5ff}
+.primary{background:#80e4ff;color:#071122;font-weight:700}
+.row{margin:12px 0}
+video{width:100%;max-height:60vh;background:black}
+#status{color:#88e5ff}
+#out{overflow-wrap:anywhere}
+#out div.row{border-bottom:1px solid #233958;padding-bottom:10px}
+</style>
+<link rel="stylesheet" href="language.css">
+<header><a href="index.html"><img width="38" src="images/app-icon.png" alt="">Veylix TV</a><div class="row"><a href="#">工具中心</a><a href="#help">使用指南</a></div></header>
+<main></main>
+<script src="translations.js?v=veylix1"></script>
+<script src="language.js"></script>
+<script src="vendor/hls.light.min.js"></script>
+<script src="tools.js?v=veylix1"></script>
+</html>

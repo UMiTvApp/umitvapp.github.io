@@ -1,0 +1,32 @@
+[
+  {
+    "kind": "sport",
+    "title": "",
+    "image": "https://umitvapp.github.io/VeylixTV/images/sport.webp",
+    "target": null
+  },
+  {
+    "kind": "movie",
+    "title": "",
+    "image": "https://umitvapp.github.io/VeylixTV/images/movie.webp",
+    "target": null
+  },
+  {
+    "kind": "anime",
+    "title": "",
+    "image": "https://umitvapp.github.io/VeylixTV/images/anime.webp",
+    "target": null
+  },
+  {
+    "kind": "movie",
+    "title": "",
+    "image": "https://umitvapp.github.io/VeylixTV/images/iron-man.webp",
+    "target": null
+  },
+  {
+    "kind": "anime",
+    "title": "",
+    "image": "https://umitvapp.github.io/VeylixTV/images/naruto.webp",
+    "target": null
+  }
+]
