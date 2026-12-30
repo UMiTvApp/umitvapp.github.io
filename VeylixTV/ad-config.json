@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "enabled": true,
+  "coldOpen": true,
+  "resumeOpen": true,
+  "header": true,
+  "mediaHeader": true,
+  "homeHeader": true,
+  "channelsHeader": true,
+  "guideHeader": true,
+  "settingsBanner": true,
+  "feed": true,
+  "banner": "collapsible",
+  "interstitial": true,
+  "movieEnd": true,
+  "feedEvery": 6,
+  "gridRows": 3,
+  "visits": 3,
+  "cooldownSeconds": 90,
+  "backgroundSeconds": 60
+}
