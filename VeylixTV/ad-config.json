@@ -11,7 +11,7 @@
     "guideHeader": false,
     "settingsBanner": true,
     "feed": false,
-    "banner": "collapsible",
+    "banner": "off",
     "interstitial": false,
     "movieEnd": false,
     "feedEvery": 6,
