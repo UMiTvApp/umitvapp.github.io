@@ -1,0 +1,35 @@
+header .locale-trigger,.locale-dialog button{
+  display:block;width:auto;font:inherit;color:#e5f2ff;border:1px solid #364a65;
+  border-radius:12px;padding:7px 14px;cursor:pointer;background:#101b2d
+}
+header .locale-trigger{font-size:14px;white-space:nowrap}
+header .locale-trigger:hover,.locale-dialog button:hover{border-color:#83e5ff}
+.locale-dialog{width:min(360px,90vw);border:1px solid #344e70;border-radius:22px;
+  background:#101c30;color:white;padding:22px;box-shadow:0 24px 80px #0008}
+.locale-dialog::backdrop{background:#030812bf;backdrop-filter:blur(6px)}
+.locale-dialog form{display:grid;gap:10px}
+.locale-dialog form div{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px}
+.locale-dialog h2{font-size:21px;margin:0}
+.locale-dialog form>button{text-align:left;width:100%;padding:12px 16px}
+.locale-dialog button[aria-pressed=true]{background:#153551;border-color:#79e5ff;color:#79e5ff}
+.locale-dialog button[aria-pressed=true]::after{content:'✓';float:right}
+html[lang=en] .hero h1{font-size:clamp(40px,5vw,68px)}
+@media(max-width:900px){
+  header{gap:10px}
+  header nav,header .row{order:3;width:100%;margin:0;justify-content:space-between}
+}
+.locale-dialog{width:min(470px,94vw);max-height:88dvh;overflow:auto}
+.locale-dialog form{grid-template-columns:repeat(2,minmax(0,1fr))}
+.locale-dialog form div,.locale-dialog [value=auto]{grid-column:1/-1}
+.locale-dialog form>button{text-align:start;overflow-wrap:anywhere}
+.locale-dialog button[aria-pressed=true]::after{float:inline-end}
+html:not([lang=zh-CN]) .hero h1{font-size:clamp(35px,4.5vw,62px)}
+h1,h2,button,nav a,strong,.hero>div,.guide>div{min-width:0;overflow-wrap:anywhere}
+html[dir=rtl] :is(h1,h2,small){letter-spacing:normal}
+html[dir=rtl] [data-shot]{text-align:right}
+html[dir=rtl] b small{margin:0 0 0 16px}
+html[dir=rtl] :is(.stage,textarea,input[type=url],video){direction:ltr}
+@media(max-width:420px){.locale-dialog{padding:14px}.locale-dialog form>button{padding:11px 8px}}
+footer a[hreflang=en]::after{content:" (EN)";font-size:.8em}
+html[lang=en] footer a[hreflang=en]::after{content:none}
+.file-picker small{overflow-wrap:anywhere}
