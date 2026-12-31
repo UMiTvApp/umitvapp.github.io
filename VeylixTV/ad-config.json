@@ -9,7 +9,7 @@
     "homeHeader": true,
     "channelsHeader": true,
     "guideHeader": true,
-    "settingsBanner": true,
+    "settingsBanner": false,
     "feed": true,
     "banner": "collapsible",
     "interstitial": true,
@@ -17,7 +17,7 @@
     "feedEvery": 6,
     "gridRows": 3,
     "visits": 3,
-    "cooldownSeconds": 90,
+    "cooldownSeconds": 120,
     "backgroundSeconds": 60
   },
   "ios": {
